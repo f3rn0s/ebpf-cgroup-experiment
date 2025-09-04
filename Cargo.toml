@@ -1,0 +1,16 @@
+[package]
+name = "runcargoslower"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[build-dependencies]
+vmlinux = { git = "https://github.com/libbpf/vmlinux.h.git", rev = "83a228cf37fc65f2d14e4896a04922b5ee531a94" }
+libbpf-cargo = "0.25.0"
+
+[dependencies]
+libbpf-rs = "*"
+anyhow = "1.0.99"
+libc = "0.2"
+plain = "0.2"
